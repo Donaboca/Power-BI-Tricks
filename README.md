@@ -1,6 +1,7 @@
 # Power BI Tricks
 
 ## Sisällysluettelo
+- [17.12.2026 - Tietoturvaraportti](#17122026---tietoturvaraportti)
 - [13.11.2026 - Otsikot tuomaan kontekstia visuaaleihin](#13112026---otsikot-tuomaan-kontekstia-visuaaleihin)
 - [04.11.2026 - SemPy ja XMLA endpoint - semanttinen malli ohjelmallisesti](#04112026---sempy-ja-xmla-endpoint---semanttinen-malli-ohjelmallisesti)
 - [29.10.2026 - Agenttipohjainen raporttikehitys](#29102026---agenttipohjainen-raporttikehitys)
@@ -22,6 +23,12 @@
 - [Toinen esimerkki UDF:n käytöstä](#toinen-esimerkki-udfn-käytöstä)
 - [User Defined Functions - Käyttäjän määrittelemät funktiot](#user-defined-functions---käyttäjän-määrittelemät-funktiot)
 - [Dynaaminen Power BI matriisin rivien ja sarakkeiden suodatus](#dynaaminen-power-bi-matriisin-rivien-ja-sarakkeiden-suodatus)
+
+---
+
+### 17.12.2026 - Tietoturvaraportti
+
+![](SecRep.gif)
 
 ---
 ### 13.11.2026 - Otsikot tuomaan kontekstia visuaaleihin
