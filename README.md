@@ -1,6 +1,7 @@
 # Power BI Tricks
 
 ## Sisällysluettelo
+- [18.12.2026 - Uutta Power BI:ssä (joulukuu 2026)](#18122026---uutta-power-bissä-joulukuu-2026)
 - [17.12.2026 - Tietoturvaraportti](#17122026---tietoturvaraportti)
 - [13.11.2026 - Otsikot tuomaan kontekstia visuaaleihin](#13112026---otsikot-tuomaan-kontekstia-visuaaleihin)
 - [04.11.2026 - SemPy ja XMLA endpoint - semanttinen malli ohjelmallisesti](#04112026---sempy-ja-xmla-endpoint---semanttinen-malli-ohjelmallisesti)
@@ -25,7 +26,13 @@
 - [Dynaaminen Power BI matriisin rivien ja sarakkeiden suodatus](#dynaaminen-power-bi-matriisin-rivien-ja-sarakkeiden-suodatus)
 
 ---
+### 18.12.2026 - Uutta Power BI:ssä (joulukuu 2026)
 
+#### Pyöristetyt ja leikatut kulmat Power BI-visuaaleissa (bar, column, waterfall ja ribbon)
+
+![](Corners.png)
+
+---
 ### 17.12.2026 - Tietoturvaraportti
 
 ![](SecRep.gif)
